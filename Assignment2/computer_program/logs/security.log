@@ -1,0 +1,178 @@
+2025-11-19 21:52:45,439 INFO [app] [2025-11-19T21:52:45.434311Z] MFA enabled + verified user id=3 ip=127.0.0.1
+2025-11-19 21:54:43,977 INFO [app] [2025-11-19T21:54:43.972429Z] MFA enabled + verified user id=3 ip=127.0.0.1
+2025-11-19 22:08:20,555 WARNING [app] [2025-11-19T22:08:20.550511Z] Invalid TOTP during setup user id=3 ip=127.0.0.1
+2025-11-19 22:08:44,090 INFO [app] [2025-11-19T22:08:44.085685Z] MFA enabled + verified user id=3 ip=127.0.0.1
+2025-11-19 22:09:08,864 WARNING [app] [2025-11-19T22:09:08.864821Z] 403 forbidden user-dashboard user_id=3 ip=127.0.0.1
+2025-11-19 22:09:10,636 WARNING [app] [2025-11-19T22:09:10.636049Z] 403 forbidden moderator user_id=3 ip=127.0.0.1
+2025-11-19 22:30:37,807 WARNING [app] [2025-11-19T22:30:37.411659Z] Failed login attempt user_id=3 ip=127.0.0.1 count=1
+2025-11-19 22:30:43,232 WARNING [app] [2025-11-19T22:30:42.905094Z] Failed login attempt user_id=3 ip=127.0.0.1 count=2
+2025-11-19 22:30:47,363 WARNING [app] [2025-11-19T22:30:47.027569Z] Failed login attempt user_id=3 ip=127.0.0.1 count=3
+2025-11-19 22:30:47,363 INFO [app] [2025-11-19T22:30:47.027569Z] CAPTCHA trigger user_id=3 ip=127.0.0.1
+2025-11-19 22:31:29,698 INFO [app] [2025-11-19T22:31:29.694202Z] MFA enabled + verified user id=3 ip=127.0.0.1
+2025-11-19 22:31:39,576 WARNING [app] [2025-11-19T22:31:39.576088Z] 403 forbidden user-dashboard user_id=3 ip=127.0.0.1
+2025-11-19 22:31:40,509 WARNING [app] [2025-11-19T22:31:40.509311Z] 403 forbidden moderator user_id=3 ip=127.0.0.1
+2025-11-19 22:33:10,270 WARNING [app] [2025-11-19T22:33:10.267948Z] Validation failed user id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-19 22:33:25,306 WARNING [app] [2025-11-19T22:33:25.303505Z] Validation failed user id=None ip=127.0.0.1 errors={'password': ['This field is required.']}
+2025-11-19 22:36:07,251 WARNING [app] [2025-11-19T22:36:07.245349Z] Validation failed user id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-19 22:53:37,299 WARNING [app] [2025-11-19T22:53:37.293666Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-19 22:56:14,096 WARNING [app] [2025-11-19T22:56:14.094475Z] Validation failed user_id=None ip=127.0.0.1 errors={'password': ['This field is required.']}
+2025-11-19 22:56:23,614 WARNING [app] [2025-11-19T22:56:23.128422Z] Failed login attempt user_id=3 ip=127.0.0.1 count=1
+2025-11-19 22:56:27,248 WARNING [app] [2025-11-19T22:56:26.879219Z] Failed login attempt user_id=3 ip=127.0.0.1 count=2
+2025-11-19 22:56:30,738 WARNING [app] [2025-11-19T22:56:30.374198Z] Failed login attempt user_id=3 ip=127.0.0.1 count=3
+2025-11-19 22:56:30,739 INFO [app] [2025-11-19T22:56:30.374198Z] CAPTCHA trigger user_id=3 ip=127.0.0.1
+2025-11-19 23:11:05,398 WARNING [app] [2025-11-19T23:11:05.398640Z] 403 forbidden moderator user_id=3 ip=127.0.0.1
+2025-11-19 23:11:06,817 WARNING [app] [2025-11-19T23:11:06.817340Z] 403 forbidden user-dashboard user_id=3 ip=127.0.0.1
+2025-11-19 23:12:22,646 WARNING [app] [2025-11-19T23:12:22.646319Z] 403 forbidden moderator user_id=3 ip=127.0.0.1
+2025-11-19 23:12:24,786 WARNING [app] [2025-11-19T23:12:24.786914Z] 403 forbidden user-dashboard user_id=3 ip=127.0.0.1
+2025-11-19 23:14:28,946 WARNING [app] [2025-11-19T23:14:28.946742Z] 403 forbidden moderator user_id=3 ip=127.0.0.1
+2025-11-19 23:14:29,831 WARNING [app] [2025-11-19T23:14:29.831417Z] 403 forbidden user-dashboard user_id=3 ip=127.0.0.1
+2025-11-20 12:17:27,495 WARNING [app] [2025-11-20T12:17:27.486344Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 12:18:00,318 WARNING [app] [2025-11-20T12:18:00.316063Z] Validation failed user_id=None ip=127.0.0.1 errors={'password': ['This field is required.']}
+2025-11-20 12:19:27,701 WARNING [app] [2025-11-20T12:19:27.700431Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 13:10:18,612 WARNING [app] [2025-11-20T13:10:18.602975Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 13:11:48,474 WARNING [app] [2025-11-20T13:11:48.473096Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 13:15:21,484 WARNING [app] [2025-11-20T13:15:21.483702Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 18:58:25,783 WARNING [app] [2025-11-20T18:58:25.778991Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:00:12,461 WARNING [app] [2025-11-20T19:00:12.458681Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:00:48,571 WARNING [app] [2025-11-20T19:00:48.570401Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:01:57,485 WARNING [app] [2025-11-20T19:01:57.483720Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:01:59,945 WARNING [app] [2025-11-20T19:01:59.942888Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:02:01,173 WARNING [app] [2025-11-20T19:02:01.171296Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:02:02,953 WARNING [app] [2025-11-20T19:02:02.951664Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:02:07,522 WARNING [app] [2025-11-20T19:02:07.521345Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:02:24,155 WARNING [app] [2025-11-20T19:02:24.154442Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:02:26,117 WARNING [app] [2025-11-20T19:02:26.114782Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:03:03,174 WARNING [app] [2025-11-20T19:03:03.172057Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:03:05,657 WARNING [app] [2025-11-20T19:03:05.654263Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:03:07,473 WARNING [app] [2025-11-20T19:03:07.471991Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:03:13,262 WARNING [app] [2025-11-20T19:03:13.261267Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:05:05,067 WARNING [app] [2025-11-20T19:05:05.065882Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:05:06,358 WARNING [app] [2025-11-20T19:05:06.356905Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:05:07,627 WARNING [app] [2025-11-20T19:05:07.624565Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:11:39,703 WARNING [app] [2025-11-20T19:11:39.701999Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:11:40,666 WARNING [app] [2025-11-20T19:11:40.664016Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:11:48,309 WARNING [app] [2025-11-20T19:11:48.307253Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:15:09,505 WARNING [app] [2025-11-20T19:15:09.504219Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:18:35,339 WARNING [app] [2025-11-20T19:18:35.336673Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:26:57,192 WARNING [app] [2025-11-20T19:26:57.190137Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:27:02,489 WARNING [app] [2025-11-20T19:27:02.487877Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-20 19:27:08,947 WARNING [app] [2025-11-20T19:27:08.946115Z] Validation failed user_id=None ip=127.0.0.1 errors={'password': ['This field is required.']}
+2025-11-20 19:28:38,639 WARNING [app] [2025-11-20T19:28:38.636532Z] Invalid TOTP during setup user_id=3 ip=127.0.0.1
+2025-11-20 19:31:00,461 WARNING [app] [2025-11-20T19:31:00.455836Z] Invalid TOTP during setup user_id=3 ip=127.0.0.1
+2025-11-20 19:31:07,955 WARNING [app] [2025-11-20T19:31:07.953188Z] Invalid TOTP during setup user_id=3 ip=127.0.0.1
+2025-11-20 19:32:42,382 INFO [app] [2025-11-20T19:32:42.374380Z] MFA enabled + verified user_id=3 ip=127.0.0.1
+2025-11-20 19:32:50,446 WARNING [app] [2025-11-20T19:32:50.446897Z] 403 forbidden user-dashboard user_id=3 ip=127.0.0.1
+2025-11-20 19:32:51,659 WARNING [app] [2025-11-20T19:32:51.659473Z] 403 forbidden moderator user_id=3 ip=127.0.0.1
+2025-11-20 19:57:25,461 INFO [app] [2025-11-20T19:57:23.907845Z] Password changed successfully user_id=3 ip=127.0.0.1
+2025-11-20 20:01:15,975 INFO [app] [2025-11-20T20:01:15.968778Z] MFA enabled + verified user_id=3 ip=127.0.0.1
+2025-11-20 20:01:20,172 WARNING [app] [2025-11-20T20:01:20.172122Z] 403 forbidden user-dashboard user_id=3 ip=127.0.0.1
+2025-11-20 20:01:21,744 WARNING [app] [2025-11-20T20:01:21.744823Z] 403 forbidden moderator user_id=3 ip=127.0.0.1
+2025-11-20 20:01:51,273 WARNING [app] [2025-11-20T20:01:50.979576Z] Password change failed (wrong current password) user_id=3 ip=127.0.0.1
+2025-11-20 20:04:22,459 WARNING [app] [2025-11-20T20:04:22.167036Z] Password change failed (wrong current password) user_id=3 ip=127.0.0.1
+2025-11-20 21:53:24,846 WARNING [app] [2025-11-20T21:53:24.504640Z] Failed login attempt user_id=3 ip=127.0.0.1 count=1
+2025-11-20 21:53:44,608 WARNING [app] [2025-11-20T21:53:44.268501Z] Failed login attempt user_id=3 ip=127.0.0.1 count=2
+2025-11-20 21:54:27,906 INFO [app] [2025-11-20T21:54:27.899988Z] MFA enabled + verified user_id=3 ip=127.0.0.1
+2025-11-20 21:54:37,689 WARNING [app] [2025-11-20T21:54:37.689072Z] 403 forbidden user-dashboard user_id=3 ip=127.0.0.1
+2025-11-20 21:54:39,168 WARNING [app] [2025-11-20T21:54:39.168475Z] 403 forbidden moderator user_id=3 ip=127.0.0.1
+2025-11-20 21:56:17,138 WARNING [app] [2025-11-20T21:56:17.133423Z] Invalid TOTP during setup user_id=3 ip=127.0.0.1
+2025-11-20 21:56:37,857 INFO [app] [2025-11-20T21:56:37.852428Z] MFA enabled + verified user_id=3 ip=127.0.0.1
+2025-11-20 21:56:43,200 WARNING [app] [2025-11-20T21:56:43.200363Z] 403 forbidden user-dashboard user_id=3 ip=127.0.0.1
+2025-11-20 21:56:43,854 WARNING [app] [2025-11-20T21:56:43.854707Z] 403 forbidden moderator user_id=3 ip=127.0.0.1
+2025-11-20 21:58:29,979 INFO [app] [2025-11-20T21:58:29.971200Z] MFA enabled + verified user_id=3 ip=127.0.0.1
+2025-11-20 21:58:36,827 WARNING [app] [2025-11-20T21:58:36.826956Z] 403 forbidden moderator user_id=3 ip=127.0.0.1
+2025-11-20 21:58:37,732 WARNING [app] [2025-11-20T21:58:37.732730Z] 403 forbidden user-dashboard user_id=3 ip=127.0.0.1
+2025-11-23 00:40:43,358 WARNING [app] [2025-11-23T00:40:43.350534Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-23 00:42:26,492 INFO [app] [2025-11-23T00:42:26.487136Z] MFA enabled + verified user_id=3 ip=127.0.0.1
+2025-11-23 00:42:36,229 WARNING [app] [2025-11-23T00:42:36.229352Z] 403 forbidden user-dashboard user_id=3 ip=127.0.0.1
+2025-11-23 00:42:37,190 WARNING [app] [2025-11-23T00:42:37.190105Z] 403 forbidden moderator user_id=3 ip=127.0.0.1
+2025-11-23 00:43:13,306 WARNING [app] [2025-11-23T00:43:12.989654Z] Password change failed (wrong current password) user_id=3 ip=127.0.0.1
+2025-11-23 00:43:38,824 INFO [app] [2025-11-23T00:43:37.898123Z] Password changed successfully user_id=3 ip=127.0.0.1
+2025-11-24 20:56:03,695 WARNING [app] [2025-11-24T20:56:03.280035Z] Failed login attempt user_id=3 ip=127.0.0.1 count=1
+2025-11-24 20:56:07,253 WARNING [app] [2025-11-24T20:56:06.904566Z] Failed login attempt user_id=3 ip=127.0.0.1 count=2
+2025-11-24 20:56:10,608 WARNING [app] [2025-11-24T20:56:10.245759Z] Failed login attempt user_id=3 ip=127.0.0.1 count=3
+2025-11-24 20:56:10,609 INFO [app] [2025-11-24T20:56:10.245759Z] CAPTCHA trigger user_id=3 ip=127.0.0.1
+2025-11-24 20:56:17,472 WARNING [app] [2025-11-24T20:56:16.983058Z] Failed login attempt user_id=3 ip=127.0.0.1 count=4
+2025-11-24 20:56:17,472 INFO [app] [2025-11-24T20:56:16.983058Z] CAPTCHA trigger user_id=3 ip=127.0.0.1
+2025-11-24 20:56:30,146 WARNING [app] [2025-11-24T20:56:29.752348Z] Failed login attempt user_id=3 ip=127.0.0.1 count=5
+2025-11-24 21:02:39,021 INFO [app] [2025-11-24T21:02:38.986176Z] Lock expired; counters reset user_id=3 ip=127.0.0.1
+2025-11-24 21:03:19,682 INFO [app] [2025-11-24T21:03:19.676100Z] MFA enabled + verified user_id=3 ip=127.0.0.1
+2025-11-24 21:03:26,324 WARNING [app] [2025-11-24T21:03:26.324673Z] 403 forbidden user-dashboard user_id=3 ip=127.0.0.1
+2025-11-24 21:03:27,811 WARNING [app] [2025-11-24T21:03:27.811166Z] 403 forbidden moderator user_id=3 ip=127.0.0.1
+2025-11-24 21:03:34,790 WARNING [app] [2025-11-24T21:03:34.790179Z] 403 forbidden user-dashboard user_id=3 ip=127.0.0.1
+2025-11-24 21:58:59,467 INFO [app] [2025-11-24T21:58:59.463147Z] MFA enabled + verified user_id=3 ip=127.0.0.1
+2025-11-24 21:59:03,906 WARNING [app] [2025-11-24T21:59:03.906894Z] 403 forbidden user-dashboard user_id=3 ip=127.0.0.1
+2025-11-24 21:59:04,953 WARNING [app] [2025-11-24T21:59:04.953373Z] 403 forbidden moderator user_id=3 ip=127.0.0.1
+2025-11-24 22:22:53,521 INFO [app] [2025-11-24T22:22:53.515888Z] MFA enabled + verified user_id=3 ip=127.0.0.1
+2025-11-24 22:22:57,566 WARNING [app] [2025-11-24T22:22:57.566732Z] 403 forbidden moderator user_id=3 ip=127.0.0.1
+2025-11-24 22:23:00,479 WARNING [app] [2025-11-24T22:23:00.479295Z] 403 forbidden user-dashboard user_id=3 ip=127.0.0.1
+2025-11-24 22:23:36,766 INFO [app] [2025-11-24T22:23:36.763119Z] MFA verified user_id=3 ip=127.0.0.1
+2025-11-24 22:24:29,052 WARNING [app] [2025-11-24T22:24:28.738806Z] Password change failed (wrong current password) user_id=3 ip=127.0.0.1
+2025-11-24 22:30:23,480 INFO [app] [2025-11-24T22:30:23.475048Z] MFA enabled + verified user_id=4 ip=127.0.0.1
+2025-11-24 22:30:31,927 WARNING [app] [2025-11-24T22:30:31.926995Z] 403 forbidden moderator user_id=4 ip=127.0.0.1
+2025-11-24 22:30:33,325 WARNING [app] [2025-11-24T22:30:33.325873Z] 403 forbidden admin-panel user_id=4 ip=127.0.0.1
+2025-11-24 22:32:53,506 WARNING [app] [2025-11-24T22:32:53.219579Z] Password change failed (wrong current password) user_id=4 ip=127.0.0.1
+2025-11-24 22:44:14,516 WARNING [app] [2025-11-24T22:44:14.123325Z] Failed login attempt user_id=3 ip=127.0.0.1 count=1
+2025-11-24 22:44:18,439 WARNING [app] [2025-11-24T22:44:18.093579Z] Failed login attempt user_id=3 ip=127.0.0.1 count=2
+2025-11-24 22:44:20,972 WARNING [app] [2025-11-24T22:44:20.970699Z] Validation failed user_id=3 ip=127.0.0.1 errors={'password': ['This field is required.']}
+2025-11-24 22:44:28,342 WARNING [app] [2025-11-24T22:44:28.018054Z] Failed login attempt user_id=3 ip=127.0.0.1 count=3
+2025-11-24 22:44:28,342 INFO [app] [2025-11-24T22:44:28.018054Z] CAPTCHA trigger user_id=3 ip=127.0.0.1
+2025-11-24 22:44:36,235 WARNING [app] [2025-11-24T22:44:36.232047Z] Validation failed user_id=3 ip=127.0.0.1 errors={'recaptcha': ['The response parameter is missing.']}
+2025-11-24 22:51:26,117 WARNING [app] [2025-11-24T22:51:26.115258Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-24 22:59:32,948 WARNING [app] [2025-11-24T22:59:32.592005Z] Failed login attempt user_id=4 ip=127.0.0.1 count=1
+2025-11-24 22:59:39,432 WARNING [app] [2025-11-24T22:59:39.047024Z] Failed login attempt user_id=4 ip=127.0.0.1 count=2
+2025-11-24 22:59:42,131 WARNING [app] [2025-11-24T22:59:41.808106Z] Failed login attempt user_id=4 ip=127.0.0.1 count=3
+2025-11-24 22:59:42,131 INFO [app] [2025-11-24T22:59:41.808106Z] CAPTCHA trigger user_id=4 ip=127.0.0.1
+2025-11-24 22:59:53,072 WARNING [app] [2025-11-24T22:59:52.573668Z] Failed login attempt user_id=4 ip=127.0.0.1 count=4
+2025-11-24 22:59:53,073 INFO [app] [2025-11-24T22:59:52.573668Z] CAPTCHA trigger user_id=4 ip=127.0.0.1
+2025-11-24 22:59:58,179 WARNING [app] [2025-11-24T22:59:57.729723Z] Failed login attempt user_id=4 ip=127.0.0.1 count=5
+2025-11-24 23:12:24,894 WARNING [app] [2025-11-24T23:12:24.885381Z] Validation failed user_id=None ip=127.0.0.1 errors={'username': ['This field is required.'], 'password': ['This field is required.']}
+2025-11-24 23:13:36,667 WARNING [app] [2025-11-24T23:13:36.664262Z] Invalid TOTP during setup user_id=3 ip=127.0.0.1
+2025-11-24 23:13:48,106 INFO [app] [2025-11-24T23:13:48.103577Z] MFA enabled + verified user_id=3 ip=127.0.0.1
+2025-11-24 23:14:10,067 WARNING [app] [2025-11-24T23:14:10.067820Z] 403 forbidden user-dashboard user_id=3 ip=127.0.0.1
+2025-11-24 23:14:10,713 WARNING [app] [2025-11-24T23:14:10.713531Z] 403 forbidden moderator user_id=3 ip=127.0.0.1
+2025-11-24 23:14:57,180 INFO [app] [2025-11-24T23:14:57.174957Z] MFA enabled + verified user_id=2 ip=127.0.0.1
+2025-11-24 23:15:01,439 WARNING [app] [2025-11-24T23:15:01.439812Z] 403 forbidden user-dashboard user_id=2 ip=127.0.0.1
+2025-11-24 23:15:05,192 WARNING [app] [2025-11-24T23:15:05.192718Z] 403 forbidden admin-panel user_id=2 ip=127.0.0.1
+2025-11-24 23:15:40,750 INFO [app] [2025-11-24T23:15:40.747287Z] MFA enabled + verified user_id=1 ip=127.0.0.1
+2025-11-24 23:15:46,752 WARNING [app] [2025-11-24T23:15:46.752596Z] 403 forbidden moderator user_id=1 ip=127.0.0.1
+2025-11-24 23:15:48,233 WARNING [app] [2025-11-24T23:15:48.233451Z] 403 forbidden admin-panel user_id=1 ip=127.0.0.1
+2025-11-24 23:16:14,445 WARNING [app] [2025-11-24T23:16:14.101309Z] Failed login attempt user_id=4 ip=127.0.0.1 count=1
+2025-11-24 23:16:17,496 WARNING [app] [2025-11-24T23:16:17.133494Z] Failed login attempt user_id=4 ip=127.0.0.1 count=2
+2025-11-24 23:16:19,739 WARNING [app] [2025-11-24T23:16:19.382924Z] Failed login attempt user_id=4 ip=127.0.0.1 count=3
+2025-11-24 23:16:19,739 INFO [app] [2025-11-24T23:16:19.382924Z] CAPTCHA trigger user_id=4 ip=127.0.0.1
+2025-11-24 23:16:23,916 WARNING [app] [2025-11-24T23:16:23.914928Z] Validation failed user_id=4 ip=127.0.0.1 errors={'recaptcha': ['The response parameter is missing.']}
+2025-11-24 23:16:49,324 INFO [app] [2025-11-24T23:16:49.320247Z] MFA enabled + verified user_id=4 ip=127.0.0.1
+2025-11-24 23:16:54,877 WARNING [app] [2025-11-24T23:16:54.877100Z] 403 forbidden moderator user_id=4 ip=127.0.0.1
+2025-11-24 23:16:55,562 WARNING [app] [2025-11-24T23:16:55.562852Z] 403 forbidden admin-panel user_id=4 ip=127.0.0.1
+2025-11-24 23:16:57,682 WARNING [app] [2025-11-24T23:16:57.682284Z] 403 forbidden admin-panel user_id=4 ip=127.0.0.1
+2025-11-24 23:17:00,012 WARNING [app] [2025-11-24T23:17:00.012787Z] 403 forbidden admin-panel user_id=4 ip=127.0.0.1
+2025-11-24 23:17:08,501 WARNING [app] [2025-11-24T23:17:08.096619Z] Failed login attempt user_id=4 ip=127.0.0.1 count=1
+2025-11-24 23:17:11,877 WARNING [app] [2025-11-24T23:17:11.484954Z] Failed login attempt user_id=4 ip=127.0.0.1 count=2
+2025-11-24 23:17:18,846 WARNING [app] [2025-11-24T23:17:18.518990Z] Failed login attempt user_id=4 ip=127.0.0.1 count=3
+2025-11-24 23:17:18,847 INFO [app] [2025-11-24T23:17:18.518990Z] CAPTCHA trigger user_id=4 ip=127.0.0.1
+2025-11-24 23:17:25,753 WARNING [app] [2025-11-24T23:17:25.337670Z] Failed login attempt user_id=4 ip=127.0.0.1 count=4
+2025-11-24 23:17:25,754 INFO [app] [2025-11-24T23:17:25.337670Z] CAPTCHA trigger user_id=4 ip=127.0.0.1
+2025-11-24 23:17:30,403 WARNING [app] [2025-11-24T23:17:29.974730Z] Failed login attempt user_id=4 ip=127.0.0.1 count=5
+2025-11-27 20:35:57,546 WARNING [app] Failed login attempt user_id=3 ip=127.0.0.1 count=1
+2025-11-27 20:36:01,766 WARNING [app] Failed login attempt user_id=3 ip=127.0.0.1 count=2
+2025-11-27 20:36:04,770 WARNING [app] Failed login attempt user_id=3 ip=127.0.0.1 count=3
+2025-11-27 20:36:04,771 INFO [app] CAPTCHA trigger user_id=3 ip=127.0.0.1
+2025-11-27 20:39:31,822 WARNING [app] Failed login attempt user_id=4 ip=127.0.0.1 count=1
+2025-11-27 20:39:34,947 WARNING [app] Failed login attempt user_id=4 ip=127.0.0.1 count=2
+2025-11-27 20:39:42,555 WARNING [app] Failed login attempt user_id=4 ip=127.0.0.1 count=3
+2025-11-27 20:39:42,555 INFO [app] CAPTCHA trigger user_id=4 ip=127.0.0.1
+2025-11-27 20:39:48,143 WARNING [app] Failed login attempt user_id=4 ip=127.0.0.1 count=4
+2025-11-27 20:39:48,143 INFO [app] CAPTCHA trigger user_id=4 ip=127.0.0.1
+2025-11-27 20:39:57,712 WARNING [app] Validation failed user_id=4 ip=127.0.0.1 errors={'recaptcha': ['The response parameter is missing.']}
+2025-11-27 20:40:03,593 WARNING [app] Failed login attempt user_id=4 ip=127.0.0.1 count=5
+2025-11-27 20:46:37,459 INFO [app] Lock expired; counters reset user_id=4 ip=127.0.0.1
+2025-11-27 20:46:57,444 INFO [app] MFA enabled + verified user_id=4 ip=127.0.0.1
+2025-11-27 20:47:06,244 WARNING [app] 403 forbidden moderator user_id=4 ip=127.0.0.1
+2025-11-27 20:47:07,061 WARNING [app] 403 forbidden admin-panel user_id=4 ip=127.0.0.1
+2025-11-27 20:47:18,797 WARNING [app] 403 forbidden admin-panel user_id=4 ip=127.0.0.1
+2025-11-27 20:48:19,450 WARNING [app] 403 forbidden moderator user_id=4 ip=127.0.0.1
+2025-12-01 14:01:13,373 WARNING [app] Failed login attempt user_id=3 ip=127.0.0.1 count=1
+2025-12-01 14:01:17,430 WARNING [app] Failed login attempt user_id=3 ip=127.0.0.1 count=2
+2025-12-01 14:01:20,802 WARNING [app] Failed login attempt user_id=3 ip=127.0.0.1 count=3
+2025-12-01 14:01:20,802 INFO [app] CAPTCHA trigger user_id=3 ip=127.0.0.1
+2025-12-01 14:29:37,568 WARNING [app] 400 bad request path=/register ip=127.0.0.1

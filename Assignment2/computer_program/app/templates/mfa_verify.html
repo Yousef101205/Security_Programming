@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block title %}MFA Verify{% endblock %}
+{% block content %}
+<h2>Enter your 6-digit code</h2>
+<form method="POST" novalidate>
+    {{ form.hidden_tag() }}
+    <p>
+        {{ form.code.label }}
+        {{ form.code(placeholder="6-digit code", inputmode="numeric", autocomplete="one-time-code") }}
+        {% for error in form.code.errors %}<span class="text-danger">{{ error }}</span>{% endfor %}
+    </p>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+    {% for category, message in messages %}
+        <p class="text-danger">{{ message }}</p>
+    {% endfor %}
+    {% endif %}
+    {% endwith %}
+    <p>{{ form.submit() }}</p>
+</form>
+{% endblock %}

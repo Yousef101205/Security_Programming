@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block title %}Home{% endblock %}
+{% block content %}
+  <h1>Welcome</h1>
+
+  <p>Secure Flask demo app – please log in or create an account.</p>
+
+  <a href="{{ url_for('main.login') }}" class="btn btn-primary">Log In</a>
+  <a href="{{ url_for('main.register') }}" class="btn btn-secondary">Register</a>
+
+    {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+    {% for category, message in messages %}
+        <p class="text-danger">{{ message }}</p>
+    {% endfor %}
+    {% endif %}
+    {% endwith %}
+{% endblock %}
+
+

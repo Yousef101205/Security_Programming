@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block title %}Register{% endblock %}
+{% block content %}
+<h1>Register</h1>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+    {% for category, message in messages %}
+        <p class="text-danger">{{ message }}</p>
+    {% endfor %}
+    {% endif %}
+    {% endwith %}
+<form method="POST" novalidate>
+  {{ form.hidden_tag() }}
+        <p>
+            {{ form.username.label }}
+            {{ form.username(placeholder="Username", autocomplete="username") }}
+            {% for error in form.username.errors %}
+                <span class="text-danger">{{ error }}</span>
+            {% endfor %}
+        </p>
+        <p>
+            {{ form.password.label }}
+            {{ form.password(placeholder="Password", autocomplete="new-password") }}
+            {% for error in form.password.errors %}
+                <span class="text-danger">{{ error }}</span>
+            {% endfor %}
+        </p>
+        <p>
+            {{ form.confirm_password.label }}
+            {{ form.confirm_password(placeholder="Confirm Password") }}
+            {% for error in form.confirm_password.errors %}
+                <span class="text-danger">{{ error }}</span>
+            {% endfor %}
+        </p>
+        <p>
+            {{ form.bio.label }}
+            {{ form.bio(placeholder="Bio", autocomplete="bio") }}
+            {% for error in form.bio.errors %}
+                <span class="text-danger">{{ error }}</span>
+            {% endfor %}
+        </p>
+        <p>{{ form.register() }}</p>
+    </form>
+{% endblock %}
+

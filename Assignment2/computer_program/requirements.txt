@@ -1,0 +1,13 @@
+sqlalchemy
+flask
+flask-sqlalchemy
+flask-wtf
+WTForms
+email-validator
+bleach
+flask_bcrypt
+flask_login
+flask-limiter
+flask-qrcode
+pyotp
+cryptography

@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block title %}MFA Setup{% endblock %}
+{% block content %}
+<h2>Scan this QR code with your Authenticator App</h2>
+<p><img src="{{ qrcode(uri) }}" alt="QR code"></p>
+<p>Secret Key (for manual entry): <strong>{{ secret }}</strong></p>
+
+<form method="POST" novalidate>
+    {{ form.hidden_tag() }}
+    <p>
+        {{ form.code.label }}
+        {{ form.code(placeholder="6-digit code", inputmode="numeric", autocomplete="one-time-code") }}
+        {% for error in form.code.errors %}<span class="text-danger">{{ error }}</span>{% endfor %}
+    </p>
+    {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+    {% for category, message in messages %}
+        <p class="text-danger">{{ message }}</p>
+    {% endfor %}
+    {% endif %}
+    {% endwith %}
+    <p>{{ form.submit() }}</p>
+</form>
+{% endblock %}
